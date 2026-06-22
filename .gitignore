@@ -1,0 +1,21 @@
+# --- Auto-battle pipeline runtime artifacts ---
+# Sentinel + status files written by the engine / recorder at run time
+save/autobattle.on
+save/autobattle_status.txt
+save/autobattle_test.log
+
+# Recorded clips (regenerated on every run); keep the folder + its README
+recordings/*
+!recordings/README.md
+
+# --- Engine-generated runtime state ---
+save/logs/
+save/replays/
+save/stats.json
+
+# Debug screenshots captured while tuning the HUD
+save/*.png
+
+# --- OS / editor cruft ---
+.DS_Store
+*.swp
