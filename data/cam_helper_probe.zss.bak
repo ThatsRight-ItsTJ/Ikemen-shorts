@@ -1,0 +1,67 @@
+#===============================================================================
+# cam_helper_probe.zss  (revision 9 -- smart follow, paired with a TIGHT stagebound)
+#
+# THE KEY REALIZATION:
+#   Fighters roamed in Free view not because of the camera bound
+#   (boundleft/boundright) but because of the *player* bound -- the stage's
+#   leftbound/rightbound (stagebound). Stagebound is set on every fighter every
+#   frame and is camera-INDEPENDENT, so it is the ONLY leash left when Free view
+#   drops screenbound. Set the stage's leftbound/rightbound TIGHT (inside the
+#   painted background) and the fighters stay penned even in Free view -- no
+#   roaming, no void.
+#
+#   Required stage [Camera] settings (tune to your art):
+#       leftbound = -360 ; rightbound = 360   (fighter leash, inside the art)
+#       boundleft = -360 ; boundright = 360   (camera can pan across that region)
+#
+# With the fighters penned, this smart-follow centers the action so a 9:16
+# center-crop catches it. Free view (manual pos) + smoothing.
+#===============================================================================
+
+[StateDef -2]
+
+if !isHelper && teamSide = 1 && roundState >= 2 && numHelper(7400) = 0 {
+	helper{
+		id: 7400;
+		stateno: 7400;
+		name: "CamFollow";
+		postype: p1;
+		pos: 0, -1000;
+		ownpal: 1;
+		keyctrl: 0;
+		helpertype: normal;
+	}
+}
+
+[StateDef 7400; type: S; physics: N; moveType: I; ctrl: 0; sprPriority: -5;]
+
+# clean footage: hide all bars/HUD every frame
+# AssertSpecial{ flag: nobardisplay; }   # <-- disabled so the lifebars/HUD stay visible
+
+if roundState != 2 {
+	Camera{ view: fighting; }
+}
+
+if roundState = 2 {
+	# reliable reads via player(N)
+	let p1x = player(1), pos x;
+	let p1y = player(1), pos y;
+	let p2x = player(2), pos x;
+	let p2y = player(2), pos y;
+
+	let dist    = abs($p1x - $p2x);
+	let p1IsMid = abs($p1x) <= abs($p2x);   # 1 if P1 is the more-central fighter
+
+	# follow target: midpoint when close, else the central (engaging) fighter
+	let tx = ifelse($dist < 200, ($p1x + $p2x) / 2, ifelse($p1IsMid, $p1x, $p2x));
+	let ty = ifelse($dist < 200, ($p1y + $p2y) / 2, ifelse($p1IsMid, $p1y, $p2y));
+
+	if time = 0 {
+		map(_camx) := $tx;
+		map(_camy) := $ty;
+	}
+	map(_camx) := map(_camx) + ($tx - map(_camx)) * 0.18;
+	map(_camy) := map(_camy) + ($ty - map(_camy)) * 0.08;
+
+	Camera{ view: free; pos: map(_camx), map(_camy); }
+}

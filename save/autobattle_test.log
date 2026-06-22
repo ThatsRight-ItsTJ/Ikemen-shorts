@@ -1,0 +1,118 @@
+Check A: Selecting Renderer
+Check B: Initializing GFX
+Using OpenGL 4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.1 (Mesa Intel(R) UHD Graphics 620 (KBL GT2))
+Check C: Initializing GFX Font
+Check D: We are GOOD
+WARNING: Animation missing sprite 9000,3 from data/ikemen1/system.sff
+WARNING: Duplicate action key in data/fight.def: 510 (ignored)
+Loading module: external/mods/phase0_probe.lua
+[phase0] rev 3 loaded -- logging inter-fighter DIST and MID for trigger design.
+Failed to open BGM: open sound/kfm.mid: no such file or directory
+[phase0] >>> roundState -> 0 (frame 1)
+[phase0] >>> roundState -> 1 (frame 30)
+[phase0] f=30 rs=1 | CAM x=0.0 zoom=3.500
+   P1 x=-30.7 life=1000 st=191 | P2 x=122.9 life=1000 st=191 | DIST=153.6 MID=46.1
+   HELPER 7400: NOT FOUND (normal before roundState 2)
+[phase0] f=60 rs=1 | CAM x=0.0 zoom=3.500
+   P1 x=-30.7 life=1000 st=191 | P2 x=122.9 life=1000 st=191 | DIST=153.6 MID=46.1
+   HELPER 7400: NOT FOUND (normal before roundState 2)
+[phase0] f=90 rs=1 | CAM x=0.0 zoom=3.500
+   P1 x=-30.7 life=1000 st=191 | P2 x=122.9 life=1000 st=191 | DIST=153.6 MID=46.1
+   HELPER 7400: NOT FOUND (normal before roundState 2)
+[phase0] f=120 rs=1 | CAM x=0.0 zoom=3.500
+   P1 x=-30.7 life=1000 st=0 | P2 x=122.9 life=1000 st=0 | DIST=153.6 MID=46.1
+   HELPER 7400: NOT FOUND (normal before roundState 2)
+[phase0] f=150 rs=1 | CAM x=0.0 zoom=3.500
+   P1 x=-30.7 life=1000 st=0 | P2 x=122.9 life=1000 st=0 | DIST=153.6 MID=46.1
+   HELPER 7400: NOT FOUND (normal before roundState 2)
+[phase0] f=180 rs=1 | CAM x=0.0 zoom=3.500
+   P1 x=-30.7 life=1000 st=0 | P2 x=122.9 life=1000 st=0 | DIST=153.6 MID=46.1
+   HELPER 7400: NOT FOUND (normal before roundState 2)
+[phase0] >>> roundState -> 2 (frame 208)
+[phase0] f=210 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=-23.5 life=1000 st=20 | P2 x=122.9 life=1000 st=0 | DIST=146.4 MID=49.7
+   HELPER 7400: ALIVE state=7400
+[phase0] f=240 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=-16.3 life=1000 st=800 | P2 x=126.9 life=1000 st=106 | DIST=143.2 MID=55.3
+   HELPER 7400: ALIVE state=7400
+[phase0] f=270 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=-21.9 life=893 st=5000 | P2 x=126.9 life=1000 st=1100 | DIST=148.7 MID=52.5
+   HELPER 7400: ALIVE state=7400
+[phase0] f=300 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=-29.7 life=893 st=5050 | P2 x=126.9 life=1000 st=0 | DIST=156.6 MID=48.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=330 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=-31.2 life=893 st=640 | P2 x=86.9 life=1000 st=50 | DIST=118.1 MID=27.8
+   HELPER 7400: ALIVE state=7400
+[phase0] f=360 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=-31.7 life=893 st=0 | P2 x=-126.9 life=1000 st=50 | DIST=95.1 MID=-79.3
+   HELPER 7400: ALIVE state=7400
+[phase0] f=390 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=-25.9 life=893 st=1400 | P2 x=126.9 life=943 st=5001 | DIST=152.7 MID=50.5
+   HELPER 7400: ALIVE state=7400
+[phase0] f=420 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=-29.7 life=893 st=1400 | P2 x=126.9 life=843 st=5001 | DIST=156.6 MID=48.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=450 rs=2 | CAM x=0.3 zoom=3.500
+   P1 x=-29.3 life=893 st=810 | P2 x=17.7 life=843 st=820 | DIST=47.0 MID=-5.8
+   HELPER 7400: ALIVE state=7400
+[phase0] f=480 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=-29.3 life=893 st=810 | P2 x=-31.7 life=765 st=821 | DIST=2.4 MID=-30.5
+   HELPER 7400: ALIVE state=7400
+[phase0] f=510 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=-19.3 life=893 st=1110 | P2 x=-126.9 life=765 st=5210 | DIST=107.5 MID=-73.1
+   HELPER 7400: ALIVE state=7400
+[phase0] f=540 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=5.3 life=893 st=120 | P2 x=-126.9 life=765 st=1200 | DIST=132.1 MID=-60.8
+   HELPER 7400: ALIVE state=7400
+[phase0] f=570 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=29.7 life=793 st=5001 | P2 x=-126.9 life=765 st=1200 | DIST=156.6 MID=-48.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=600 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=793 st=1300 | P2 x=-61.0 life=765 st=1410 | DIST=92.7 MID=-14.7
+   HELPER 7400: ALIVE state=7400
+[phase0] f=630 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=29.3 life=793 st=11 | P2 x=-126.9 life=765 st=50 | DIST=156.2 MID=-48.8
+   HELPER 7400: ALIVE state=7400
+[phase0] f=660 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=19.7 life=793 st=210 | P2 x=-126.9 life=765 st=154 | DIST=146.6 MID=-53.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=690 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=29.7 life=793 st=800 | P2 x=-126.9 life=765 st=1410 | DIST=156.6 MID=-48.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=720 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=693 st=5001 | P2 x=-118.6 life=765 st=1410 | DIST=150.3 MID=-43.4
+   HELPER 7400: ALIVE state=7400
+[phase0] f=750 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=636 st=5000 | P2 x=-78.3 life=765 st=210 | DIST=110.1 MID=-23.3
+   HELPER 7400: ALIVE state=7400
+[phase0] f=780 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=636 st=1300 | P2 x=-118.9 life=765 st=1200 | DIST=150.6 MID=-43.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=810 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=536 st=5001 | P2 x=-118.9 life=765 st=1200 | DIST=150.6 MID=-43.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=840 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=536 st=400 | P2 x=-118.9 life=765 st=131 | DIST=150.6 MID=-43.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=870 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=536 st=1300 | P2 x=-118.9 life=765 st=1200 | DIST=150.6 MID=-43.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=900 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=436 st=5001 | P2 x=-118.9 life=765 st=1200 | DIST=150.6 MID=-43.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=930 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=336 st=5000 | P2 x=-1.1 life=765 st=1410 | DIST=32.9 MID=15.3
+   HELPER 7400: ALIVE state=7400
+[phase0] f=960 rs=2 | CAM x=0.4 zoom=3.500
+   P1 x=31.7 life=336 st=800 | P2 x=-78.3 life=765 st=40 | DIST=110.1 MID=-23.3
+   HELPER 7400: ALIVE state=7400
+[phase0] f=990 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=-1.9 life=336 st=20 | P2 x=-126.9 life=765 st=50 | DIST=125.0 MID=-64.4
+   HELPER 7400: ALIVE state=7400
+[phase0] f=1020 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=29.7 life=336 st=1100 | P2 x=-126.9 life=710 st=5050 | DIST=156.6 MID=-48.6
+   HELPER 7400: ALIVE state=7400
+[phase0] f=1050 rs=2 | CAM x=-0.4 zoom=3.500
+   P1 x=11.3 life=336 st=210 | P2 x=-126.9 life=653 st=5020 | DIST=138.1 MID=-57.8
+   HELPER 7400: ALIVE state=7400

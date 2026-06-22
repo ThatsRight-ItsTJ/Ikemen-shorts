@@ -1,0 +1,72 @@
+Version: nightly
+Build Time: 2026.05.27
+Platform: linux (amd64)
+OpenGL 3.3
+RAM in Use: 91 MB / OS Reserved: 207 MB
+Active Goroutines: 4
+Timestamp: 2026-05-31 13:33:58
+
+Engine error
+
+Error: runtime error: invalid memory address or nil pointer dereference
+goroutine 1 [running, locked to thread]:
+github.com/yuin/gopher-lua.(*LState).PCall.func1()
+	github.com/yuin/gopher-lua@v1.1.0/state.go:1988 +0x212
+panic({0xb51cc0, 0x1083d00})
+	runtime/panic.go:884 +0x213
+main.(*PowerBar).reset(0x0)
+	github.com/ikemen-engine/Ikemen-GO/src/fightscreen.go:1062 +0x20
+main.(*FightScreen).reset(0x108e358)
+	github.com/ikemen-engine/Ikemen-GO/src/fightscreen.go:5267 +0xaa5
+main.(*System).resetRound(0x108d940)
+	github.com/ikemen-engine/Ikemen-GO/src/system.go:2252 +0xa8
+main.(*System).runMatch(0x108d940)
+	github.com/ikemen-engine/Ikemen-GO/src/system.go:3678 +0x22a
+main.systemScriptInit.func78.2()
+	github.com/ikemen-engine/Ikemen-GO/src/script.go:3021 +0x465
+main.systemScriptInit.func78(0xc0001b2630)
+	github.com/ikemen-engine/Ikemen-GO/src/script.go:3076 +0x37d
+github.com/yuin/gopher-lua.callGFunction(0xc0001b2630, 0x0)
+	github.com/yuin/gopher-lua@v1.1.0/vm.go:202 +0x37
+github.com/yuin/gopher-lua.init.3.func26(0xc0001b2630, 0x60100c04?, 0xc000176000?)
+	github.com/yuin/gopher-lua@v1.1.0/vm.go:821 +0x379
+github.com/yuin/gopher-lua.mainLoop(0xc0001b2630, 0xc0008f4540?)
+	github.com/yuin/gopher-lua@v1.1.0/vm.go:31 +0xfa
+github.com/yuin/gopher-lua.(*LState).callR(0xc0001b2630, 0x0, 0xffffffffffffffff, 0xc0001a41a0?)
+	github.com/yuin/gopher-lua@v1.1.0/state.go:1211 +0x1b4
+github.com/yuin/gopher-lua.(*LState).Call(...)
+	github.com/yuin/gopher-lua@v1.1.0/state.go:1967
+github.com/yuin/gopher-lua.(*LState).PCall(0xc0001b2630, 0x0, 0xc0008f4540?, 0x0)
+	github.com/yuin/gopher-lua@v1.1.0/state.go:2030 +0x145
+github.com/yuin/gopher-lua.(*LState).DoFile(0xc0001b2630, {0xc00026f7e1?, 0x0?})
+	github.com/yuin/gopher-lua@v1.1.0/auxlib.go:396 +0x6b
+main.realMain()
+	github.com/ikemen-engine/Ikemen-GO/src/main.go:201 +0x4e5
+main.main()
+	github.com/ikemen-engine/Ikemen-GO/src/main.go:59 +0x17
+
+stack traceback:
+	[G]: in function 'game'
+	./external/script/start.lua:1654: in function 'f_game'
+	./external/script/start.lua:2232: in function 'launchFight'
+	external/script/default.lua:2: in function <external/script/default.lua:0>
+	./external/script/start.lua:1710: in function 'f'
+	external/script/main.lua:2407: in function 'loop'
+	external/script/main.lua:2504: in function 'loop'
+	external/script/main.lua:3728: in main chunk
+	[G]: ?
+
+Go stack traceback:
+goroutine 1 [running, locked to thread]:
+runtime/debug.Stack()
+	runtime/debug/stack.go:24 +0x65
+main.handlePanic({0xb417a0?, 0xc000506040})
+	github.com/ikemen-engine/Ikemen-GO/src/main.go:362 +0x3e5
+main.realMain.func1()
+	github.com/ikemen-engine/Ikemen-GO/src/main.go:66 +0x2a
+panic({0xb417a0, 0xc000506040})
+	runtime/panic.go:884 +0x213
+main.realMain()
+	github.com/ikemen-engine/Ikemen-GO/src/main.go:206 +0x56d
+main.main()
+	github.com/ikemen-engine/Ikemen-GO/src/main.go:59 +0x17
